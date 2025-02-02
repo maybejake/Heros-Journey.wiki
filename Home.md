@@ -8,9 +8,16 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | Aquatic Eye | ![aquatic_eye](https://github.com/user-attachments/assets/562dc115-bb97-410f-965a-ccea899846ad) |
 | Archaic Eye | ![archaic_eye](https://github.com/user-attachments/assets/fded0a4b-36fa-4639-adee-ce597b10cf1c) |
 | Beastmaster's Eye | ![beastmasters_eye](https://github.com/user-attachments/assets/ecf2e2f4-4270-46cc-babc-383f18c204fa) |
-| Amber Eye |  |
-| Amber Eye |  |
-| Amber Eye |  |
-| Amber Eye |  |
-| Amber Eye |  |
+| Bound Eye | ![bound_eye](https://github.com/user-attachments/assets/c37b5427-5270-4d43-81c6-8e7c8df227df) |
+| Curious Eye | ![curious_eye](https://github.com/user-attachments/assets/8d87d549-2afb-49b8-8fe4-b5824c61f5db) |
+| Elder Eye | ![elder_eye](https://github.com/user-attachments/assets/6354b065-3435-42a1-90f1-9a5f471346e2) |
+| Eldritch Eye | ![eldritch_eye](https://github.com/user-attachments/assets/74752568-52ac-4352-9298-b91d59b79a0d) |
+| Entombed Eye | ![entombed_eye](https://github.com/user-attachments/assets/393ee5a7-634f-4914-a0fd-9e1fcfabb538) |
+| Forged Eye | ![forged_eye](https://github.com/user-attachments/assets/90c218fb-b661-4d69-a52a-8c816600cacf) |
+| Golden Eye | ![golden_eye](https://github.com/user-attachments/assets/06602a3b-1eba-4b47-86d3-c3567616a374) |
+| Ominous Eye | ![ominous_eye](https://github.com/user-attachments/assets/61dce328-0737-476f-b127-ff44ed869fbe) |
+| Opulent Eye | ![opulent_eye](https://github.com/user-attachments/assets/a6a141d4-02e3-487a-8a22-b7fccba23a39) |
+| Queen's Eye | ![queens_eye](https://github.com/user-attachments/assets/c85359d8-38fd-48da-a089-fe166c063ee7) |
+| Spellbound Eye | ![spellbound_eye](https://github.com/user-attachments/assets/e0f81fa3-b4ac-4fb7-ae79-eb05b56e107c) |
+| Withered Eye | ![withered_eye](https://github.com/user-attachments/assets/4aa97cac-0b0f-4248-9989-677257d4f6e0) |
 
