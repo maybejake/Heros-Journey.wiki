@@ -1,0 +1,1 @@
+The Archaic Eye has a 5% chance of dropping from any suspicious block via [archaeology](https://minecraft.wiki/w/Archaeology). This works regardless of the contents of the block, so is compatible with other datapacks. 
