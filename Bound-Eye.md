@@ -1,0 +1,1 @@
+The Bound eye has a 10% chance of dropping from Evokers. This includes Evokers from raids and woodland mansions.
