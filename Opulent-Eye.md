@@ -1,0 +1,1 @@
+The Opulent Eye has a 30% chance of being found in any [buried treasure](https://minecraft.wiki/w/Buried_Treasure) chest.
