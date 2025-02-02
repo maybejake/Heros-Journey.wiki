@@ -6,7 +6,7 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 |---|---|
 | [Amber Eye](https://github.com/maybejake/Heros-Journey/wiki/Amber-Eye) | ![amber_eye](https://github.com/user-attachments/assets/daca89fc-1542-4715-84ca-a41e60d31f75) |
 | [Aquatic Eye](https://github.com/maybejake/Heros-Journey/wiki/Aquatic-Eye) | ![aquatic_eye](https://github.com/user-attachments/assets/562dc115-bb97-410f-965a-ccea899846ad) |
-| Archaic Eye | ![archaic_eye](https://github.com/user-attachments/assets/fded0a4b-36fa-4639-adee-ce597b10cf1c) |
+| [Archaic Eye](https://github.com/maybejake/Heros-Journey/wiki/Archaic-Eye) | ![archaic_eye](https://github.com/user-attachments/assets/fded0a4b-36fa-4639-adee-ce597b10cf1c) |
 | Beastmaster's Eye | ![beastmasters_eye](https://github.com/user-attachments/assets/ecf2e2f4-4270-46cc-babc-383f18c204fa) |
 | Bound Eye | ![bound_eye](https://github.com/user-attachments/assets/c37b5427-5270-4d43-81c6-8e7c8df227df) |
 | Curious Eye | ![curious_eye](https://github.com/user-attachments/assets/8d87d549-2afb-49b8-8fe4-b5824c61f5db) |
