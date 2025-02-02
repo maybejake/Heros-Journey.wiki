@@ -1,0 +1,1 @@
+The Spellbound Eye has a 3% chance of dropping when enchanting any item with a third level enchantment. Third level enchantments are the third option in the enchanting table, costing 3 levels.
