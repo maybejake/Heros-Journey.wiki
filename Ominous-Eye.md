@@ -1,0 +1,1 @@
+The Ominous Eye has a 5% chance of dropping from [Ominous Vaults](https://minecraft.wiki/w/Ominous_Vault).
