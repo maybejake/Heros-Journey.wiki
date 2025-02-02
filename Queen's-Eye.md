@@ -1,0 +1,1 @@
+The Queen's Eye has a 2% chance of dropping from a beehive when sheared for honeycomb.
