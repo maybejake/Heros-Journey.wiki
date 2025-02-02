@@ -1,1 +1,1 @@
-The Aquatic Eye has a 3% chance of dropping when catching any fish. As a result, luck of the sea enchantments may reduce the likelihood of getting this eye. 
+The Aquatic Eye has a 3% chance of dropping when catching any fish with a fishing rod. As a result, luck of the sea enchantments may reduce the likelihood of getting this eye. 
