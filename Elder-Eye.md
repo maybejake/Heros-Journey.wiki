@@ -1,0 +1,1 @@
+The Elder Eyes has a 30% chance of dropping from Elder Guardians.
