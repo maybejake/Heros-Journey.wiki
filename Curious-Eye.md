@@ -1,0 +1,1 @@
+The Curious Eye has a 5% chance of being found in [Pillager Outpost](https://minecraft.wiki/w/Pillager_Outpost) chests.
