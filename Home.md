@@ -19,5 +19,5 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Opulent Eye](https://github.com/maybejake/Heros-Journey/wiki/Opulent-Eye) | ![opulent_eye](https://github.com/user-attachments/assets/a6a141d4-02e3-487a-8a22-b7fccba23a39) |
 | [Queen's Eye](https://github.com/maybejake/Heros-Journey/wiki/Queen's-Eye) | ![queens_eye](https://github.com/user-attachments/assets/c85359d8-38fd-48da-a089-fe166c063ee7) |
 | [Spellbound Eye](https://github.com/maybejake/Heros-Journey/wiki/Spellbound-Eye) | ![spellbound_eye](https://github.com/user-attachments/assets/e0f81fa3-b4ac-4fb7-ae79-eb05b56e107c) |
-| Withered Eye | ![withered_eye](https://github.com/user-attachments/assets/4aa97cac-0b0f-4248-9989-677257d4f6e0) |
+| [Withered Eye](https://github.com/maybejake/Heros-Journey/wiki/Withered-Eye) | ![withered_eye](https://github.com/user-attachments/assets/4aa97cac-0b0f-4248-9989-677257d4f6e0) |
 
