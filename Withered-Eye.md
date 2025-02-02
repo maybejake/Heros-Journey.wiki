@@ -1,0 +1,1 @@
+The Withered Eye has an 80% chance of dropping from the Wither.
