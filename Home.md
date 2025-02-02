@@ -14,7 +14,7 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Eldritch Eye](https://github.com/maybejake/Heros-Journey/wiki/Eldritch-Eye) | ![eldritch_eye](https://github.com/user-attachments/assets/74752568-52ac-4352-9298-b91d59b79a0d) |
 | [Entombed Eye](https://github.com/maybejake/Heros-Journey/wiki/Entombed-Eye) | ![entombed_eye](https://github.com/user-attachments/assets/393ee5a7-634f-4914-a0fd-9e1fcfabb538) |
 | [Forged Eye](https://github.com/maybejake/Heros-Journey/wiki/Forged-Eye) | ![forged_eye](https://github.com/user-attachments/assets/90c218fb-b661-4d69-a52a-8c816600cacf) |
-| Golden Eye | ![golden_eye](https://github.com/user-attachments/assets/06602a3b-1eba-4b47-86d3-c3567616a374) |
+| [Golden Eye](https://github.com/maybejake/Heros-Journey/wiki/Golden-Eye) | ![golden_eye](https://github.com/user-attachments/assets/06602a3b-1eba-4b47-86d3-c3567616a374) |
 | Ominous Eye | ![ominous_eye](https://github.com/user-attachments/assets/61dce328-0737-476f-b127-ff44ed869fbe) |
 | Opulent Eye | ![opulent_eye](https://github.com/user-attachments/assets/a6a141d4-02e3-487a-8a22-b7fccba23a39) |
 | Queen's Eye | ![queens_eye](https://github.com/user-attachments/assets/c85359d8-38fd-48da-a089-fe166c063ee7) |
