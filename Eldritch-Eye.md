@@ -1,0 +1,1 @@
+The Eldritch Eye has a 10% chance of being found in any [Ancient City](https://minecraft.wiki/w/Ancient_City) chests.
