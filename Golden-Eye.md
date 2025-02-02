@@ -1,0 +1,1 @@
+The Golden Eye has a 50% chance of being found in [Jungle Pyramid](https://minecraft.wiki/w/Jungle_Pyramid) chests.
