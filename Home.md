@@ -21,3 +21,9 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Spellbound Eye](https://github.com/maybejake/Heros-Journey/wiki/Spellbound-Eye) | ![spellbound_eye](https://github.com/user-attachments/assets/e0f81fa3-b4ac-4fb7-ae79-eb05b56e107c) |
 | [Withered Eye](https://github.com/maybejake/Heros-Journey/wiki/Withered-Eye) | ![withered_eye](https://github.com/user-attachments/assets/4aa97cac-0b0f-4248-9989-677257d4f6e0) |
 
+The eyes can spawned in via functions: `/function hsj:eyes/<eye>/give`
+
+Some examples:
+`/function hsj:eyes/amber/give`
+`/function hsj:eyes/eldritch/give`
+`/function hsj:eyes/archaic/give`
