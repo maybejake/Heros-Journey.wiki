@@ -27,6 +27,6 @@ Hero's Journey has been designed with compatibility in mind, no vanilla loot tab
 The eyes can spawned in via loot tables: `/loot give @s loot give hsj:...`
 
 # Custom Eyes
-As of v2.0, the eyes added by Hero's Journey are fully data-driven, meaning that other datapacks can add their own eyes. Use the existing eye's as a template, then change the `hsj.eye.type` field in `minecraft:custom_data` to an identifier for your new eye. Then, change the item model to one for your eye.
+As of v2.0, the eyes added by Hero's Journey are fully data-driven, meaning that other datapacks can add their own eyes. Use the existing eyes as a template, then change the `hsj.eye.type` field in `minecraft:custom_data` to an identifier for your new eye. Then, change the item model to one for your eye.
 
 The eye's item model also handles its appearance when placed on an end portal frame, using the "head" case. You are free to inherit from `hsj:block/portal_eye` or `hsj:block/portal_eye_sided` and add your own textures.
