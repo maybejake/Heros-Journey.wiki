@@ -1,1 +1,1 @@
-The Amber Eye has a 10% chance of dropping from broken [Creaking Hearts](https://minecraft.wiki/w/Creaking_Heart). This must be done at night, as a Creaking must die as a result of this block being broken. The eye will not drop when the block is broken with a silk touch tool.
+The Amber Eye has a 30% chance of dropping from broken [Creaking Hearts](https://minecraft.wiki/w/Creaking_Heart). This must be done at night, as a Creaking must die as a result of this block being broken.
