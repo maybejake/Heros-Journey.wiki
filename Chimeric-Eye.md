@@ -1,4 +1,4 @@
-The Chimaeric Eye is crafted using resources from animals (armadillo scute, rabbit hide, turtle scute and a goat horn). The player is given the recipe when they first get an Eye of Ender.
+The Chimeric Eye is crafted using resources from animals (armadillo scute, rabbit hide, turtle scute and a goat horn). The player is given the recipe when they first get an Eye of Ender.
 
 In pre-2.0 versions, this was called the Beastmaster's Eye.
 
