@@ -9,7 +9,7 @@ Hero's Journey has been designed with compatibility in mind, no vanilla loot tab
 | [Amber Eye](https://github.com/maybejake/Heros-Journey/wiki/Amber-Eye) | <img alt="amber_eye" src="https://github.com/user-attachments/assets/9f816bd1-6272-454d-86e7-31beab12a6df" /> |
 | [Aquatic Eye](https://github.com/maybejake/Heros-Journey/wiki/Aquatic-Eye) | <img alt="aquatic_eye" src="https://github.com/user-attachments/assets/3cabe7e3-9476-40ce-9070-41e27b6d8e35" /> |
 | [Archaic Eye](https://github.com/maybejake/Heros-Journey/wiki/Archaic-Eye) | <img  alt="archaic_eye" src="https://github.com/user-attachments/assets/579fa470-48ee-4238-8bff-85ca99bb1609" /> |
-| [Chimaeric Eye](https://github.com/maybejake/Heros-Journey/wiki/Chimaeric-Eye) | <img alt="chimaeric_eye" src="https://github.com/user-attachments/assets/56f71292-e80b-4c49-ac8f-6240ebddca58" /> |
+| [Chimeric Eye](https://github.com/maybejake/Heros-Journey/wiki/Chimeric-Eye) | <img alt="chimeric_eye" src="https://github.com/user-attachments/assets/56f71292-e80b-4c49-ac8f-6240ebddca58" /> |
 | [Bound Eye](https://github.com/maybejake/Heros-Journey/wiki/Bound-Eye) | <img alt="bound_eye" src="https://github.com/user-attachments/assets/7b23cf17-ee05-464e-8c33-6579fb07b783" /> |
 | [Curious Eye](https://github.com/maybejake/Heros-Journey/wiki/Curious-Eye) | <img alt="curious_eye" src="https://github.com/user-attachments/assets/5479be59-ce43-4c20-8927-92075dca60e7" /> |
 | [Elder Eye](https://github.com/maybejake/Heros-Journey/wiki/Elder-Eye) | <img width="32" height="32" alt="elder_eye" src="https://github.com/user-attachments/assets/6bb689ce-81dd-4379-b60a-fa128c162e5d" /> |
