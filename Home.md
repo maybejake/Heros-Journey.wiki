@@ -6,22 +6,22 @@ Hero's Journey has been designed with compatibility in mind, no vanilla loot tab
 
 |Eyes|   |
 |---|---|
-| [Amber Eye](https://github.com/maybejake/Heros-Journey/wiki/Amber-Eye) | ![amber_eye](https://github.com/user-attachments/assets/daca89fc-1542-4715-84ca-a41e60d31f75) |
-| [Aquatic Eye](https://github.com/maybejake/Heros-Journey/wiki/Aquatic-Eye) | ![aquatic_eye](https://github.com/user-attachments/assets/562dc115-bb97-410f-965a-ccea899846ad) |
-| [Archaic Eye](https://github.com/maybejake/Heros-Journey/wiki/Archaic-Eye) | ![archaic_eye](https://github.com/user-attachments/assets/fded0a4b-36fa-4639-adee-ce597b10cf1c) |
-| [Beastmaster's Eye](https://github.com/maybejake/Heros-Journey/wiki/Beastmaster's-Eye) | ![beastmasters_eye](https://github.com/user-attachments/assets/ecf2e2f4-4270-46cc-babc-383f18c204fa) |
-| [Bound Eye](https://github.com/maybejake/Heros-Journey/wiki/Bound-Eye) | ![bound_eye](https://github.com/user-attachments/assets/c37b5427-5270-4d43-81c6-8e7c8df227df) |
-| [Curious Eye](https://github.com/maybejake/Heros-Journey/wiki/Curious-Eye) | ![curious_eye](https://github.com/user-attachments/assets/8d87d549-2afb-49b8-8fe4-b5824c61f5db) |
-| [Elder Eye](https://github.com/maybejake/Heros-Journey/wiki/Elder-Eye) | ![elder_eye](https://github.com/user-attachments/assets/6354b065-3435-42a1-90f1-9a5f471346e2) |
-| [Eldritch Eye](https://github.com/maybejake/Heros-Journey/wiki/Eldritch-Eye) | ![eldritch_eye](https://github.com/user-attachments/assets/74752568-52ac-4352-9298-b91d59b79a0d) |
-| [Entombed Eye](https://github.com/maybejake/Heros-Journey/wiki/Entombed-Eye) | ![entombed_eye](https://github.com/user-attachments/assets/393ee5a7-634f-4914-a0fd-9e1fcfabb538) |
-| [Forged Eye](https://github.com/maybejake/Heros-Journey/wiki/Forged-Eye) | ![forged_eye](https://github.com/user-attachments/assets/90c218fb-b661-4d69-a52a-8c816600cacf) |
-| [Golden Eye](https://github.com/maybejake/Heros-Journey/wiki/Golden-Eye) | ![golden_eye](https://github.com/user-attachments/assets/06602a3b-1eba-4b47-86d3-c3567616a374) |
-| [Ominous Eye](https://github.com/maybejake/Heros-Journey/wiki/Ominous-Eye) | ![ominous_eye](https://github.com/user-attachments/assets/61dce328-0737-476f-b127-ff44ed869fbe) |
-| [Opulent Eye](https://github.com/maybejake/Heros-Journey/wiki/Opulent-Eye) | ![opulent_eye](https://github.com/user-attachments/assets/a6a141d4-02e3-487a-8a22-b7fccba23a39) |
-| [Queen's Eye](https://github.com/maybejake/Heros-Journey/wiki/Queen's-Eye) | ![queens_eye](https://github.com/user-attachments/assets/c85359d8-38fd-48da-a089-fe166c063ee7) |
-| [Spellbound Eye](https://github.com/maybejake/Heros-Journey/wiki/Spellbound-Eye) | ![spellbound_eye](https://github.com/user-attachments/assets/e0f81fa3-b4ac-4fb7-ae79-eb05b56e107c) |
-| [Withered Eye](https://github.com/maybejake/Heros-Journey/wiki/Withered-Eye) | ![withered_eye](https://github.com/user-attachments/assets/4aa97cac-0b0f-4248-9989-677257d4f6e0) |
+| [Amber Eye](https://github.com/maybejake/Heros-Journey/wiki/Amber-Eye) | <img alt="amber_eye" src="https://github.com/user-attachments/assets/9f816bd1-6272-454d-86e7-31beab12a6df" /> |
+| [Aquatic Eye](https://github.com/maybejake/Heros-Journey/wiki/Aquatic-Eye) | <img alt="aquatic_eye" src="https://github.com/user-attachments/assets/3cabe7e3-9476-40ce-9070-41e27b6d8e35" /> |
+| [Archaic Eye](https://github.com/maybejake/Heros-Journey/wiki/Archaic-Eye) | <img  alt="archaic_eye" src="https://github.com/user-attachments/assets/579fa470-48ee-4238-8bff-85ca99bb1609" /> |
+| [Chimaeric Eye](https://github.com/maybejake/Heros-Journey/wiki/Chimaeric-Eye) | <img alt="chimaeric_eye" src="https://github.com/user-attachments/assets/56f71292-e80b-4c49-ac8f-6240ebddca58" /> |
+| [Bound Eye](https://github.com/maybejake/Heros-Journey/wiki/Bound-Eye) | <img alt="bound_eye" src="https://github.com/user-attachments/assets/7b23cf17-ee05-464e-8c33-6579fb07b783" /> |
+| [Curious Eye](https://github.com/maybejake/Heros-Journey/wiki/Curious-Eye) | <img alt="curious_eye" src="https://github.com/user-attachments/assets/5479be59-ce43-4c20-8927-92075dca60e7" /> |
+| [Elder Eye](https://github.com/maybejake/Heros-Journey/wiki/Elder-Eye) | <img width="32" height="32" alt="elder_eye" src="https://github.com/user-attachments/assets/6bb689ce-81dd-4379-b60a-fa128c162e5d" /> |
+| [Eldritch Eye](https://github.com/maybejake/Heros-Journey/wiki/Eldritch-Eye) | <img width="32" height="32" alt="eldritch_eye" src="https://github.com/user-attachments/assets/b6857cb6-4d16-45d4-a0e2-71dbdca315c7" /> |
+| [Creeping Eye](https://github.com/maybejake/Heros-Journey/wiki/Creeping-Eye) | <img alt="creeping_eye" src="https://github.com/user-attachments/assets/86356573-e919-40fd-a62e-fdb5189adffb" /> |
+| [Forged Eye](https://github.com/maybejake/Heros-Journey/wiki/Forged-Eye) | <img alt="forged_eye" src="https://github.com/user-attachments/assets/ce1ea354-ae79-4742-a354-5de52cb69179" /> |
+| [Golden Eye](https://github.com/maybejake/Heros-Journey/wiki/Golden-Eye) | <img width="32" height="32" alt="golden_eye" src="https://github.com/user-attachments/assets/c09c3dc8-c443-4a55-a2d6-19fe60b628e6" /> |
+| [Ominous Eye](https://github.com/maybejake/Heros-Journey/wiki/Ominous-Eye) | <img alt="ominous_eye" src="https://github.com/user-attachments/assets/ec1340d2-bc35-43d1-b6de-3c2e411d599c" /> |
+| [Opulent Eye](https://github.com/maybejake/Heros-Journey/wiki/Opulent-Eye) | <img alt="opulent_eye" src="https://github.com/user-attachments/assets/49c1e58e-a508-42e8-8984-033abf8f1fce" /> |
+| [Queen's Eye](https://github.com/maybejake/Heros-Journey/wiki/Queen's-Eye) | <img alt="queens_eye" src="https://github.com/user-attachments/assets/ef4e7da6-4cd9-4701-9670-0e569eac59e7" /> |
+| [Spellbound Eye](https://github.com/maybejake/Heros-Journey/wiki/Spellbound-Eye) | <img width="32" height="32" alt="spellbound_eye" src="https://github.com/user-attachments/assets/11313fb3-aec4-4df2-bf30-8d2f8527d48e" /> |
+| [Withered Eye](https://github.com/maybejake/Heros-Journey/wiki/Withered-Eye) | <img width="32" height="32" alt="withered_eye" src="https://github.com/user-attachments/assets/fbac1bd9-64fe-496c-bc1d-cc29250c3e05" /> |
 
 # Commands
 The eyes can spawned in via loot tables: `/loot give @s loot give hsj:...`
