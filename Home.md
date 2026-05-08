@@ -2,6 +2,8 @@ Hero's Journey adds 16 new Eyes of Ender to the game, each with a unique source.
 
 Mod downloads are available on Modrinth, but this is first and foremost a datapack. This means that there may be some quirks that set it aside from other mods made specifically for their respective mod loaders.
 
+Hero's Journey has been designed with compatibility in mind, no vanilla loot tables are modified making this compatible with any other datapack!
+
 |Eyes|   |
 |---|---|
 | [Amber Eye](https://github.com/maybejake/Heros-Journey/wiki/Amber-Eye) | ![amber_eye](https://github.com/user-attachments/assets/daca89fc-1542-4715-84ca-a41e60d31f75) |
@@ -21,9 +23,10 @@ Mod downloads are available on Modrinth, but this is first and foremost a datapa
 | [Spellbound Eye](https://github.com/maybejake/Heros-Journey/wiki/Spellbound-Eye) | ![spellbound_eye](https://github.com/user-attachments/assets/e0f81fa3-b4ac-4fb7-ae79-eb05b56e107c) |
 | [Withered Eye](https://github.com/maybejake/Heros-Journey/wiki/Withered-Eye) | ![withered_eye](https://github.com/user-attachments/assets/4aa97cac-0b0f-4248-9989-677257d4f6e0) |
 
-The eyes can spawned in via functions: `/function hsj:eyes/<eye>/give`
+# Commands
+The eyes can spawned in via loot tables: `/loot give @s loot give hsj:...`
 
-Some examples:
-`/function hsj:eyes/amber/give`
-`/function hsj:eyes/eldritch/give`
-`/function hsj:eyes/archaic/give`
+# Custom Eyes
+As of v2.0, the eyes added by Hero's Journey are fully data-driven, meaning that other datapacks can add their own eyes. Use the existing eye's as a template, then change the `hsj.eye.type` field in `minecraft:custom_data` to an identifier for your new eye. Then, change the item model to one for your eye.
+
+The eye's item model also handles its appearance when placed on an end portal frame, using the "head" case. You are free to inherit from `hsj:block/portal_eye` or `hsj:block/portal_eye_sided` and add your own textures.
